@@ -914,6 +914,7 @@ The v1 on-device keys and their shapes are pinned by the A3 fixtures (`src/__fix
 - [2026-11-15 — 1.5.2 on the Mac: an always-on banner, and the display kept on](../implementations/2026-11-15-v152-mac.md)
 - [2026-11-15 — 1.5.2: one note after each focus, and the ad that follows it (DEF-011)](../implementations/2026-11-15-v152-note-sheet-once.md)
 - [2026-11-25 — Android build 1 for the Play closed test: what changed, and the emulator checks](../implementations/2026-11-25-android-build1.md)
+- ["Saved database health checks in the SQL Editor"](../implementations/2026-12-30-saved-database-health-checks.md)
 - [Design workflow — Impeccable, Apple HIG and Emil Kowalski skills](../process/DESIGN-WORKFLOW.md)
 - [Documentation conventions](../process/DOCS.md)
 - [Roadmap — Valentine Pomodoro v2](../roadmap/ROADMAP.md)
